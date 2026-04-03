@@ -1,0 +1,145 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Draft onboarding walkthrough",
+      "description": "Outline the first-run experience and collect the empty-state copy requirements.",
+      "column": "review",
+      "priority": "medium"
+    },
+    {
+      "id": "2",
+      "title": "Prepare analytics events",
+      "description": "List the task board interactions that should be tracked before implementation starts.",
+      "column": "review",
+      "priority": "high"
+    },
+    {
+      "id": "3",
+      "title": "Define release checklist",
+      "description": "Capture the final smoke checks and QA handoff items for the next production deploy.",
+      "column": "review",
+      "priority": "medium"
+    },
+    {
+      "id": "4",
+      "title": "????????????????????????xcz. gg aerg areg aerh arhg afg adf afg argczDvvDvSDvSD",
+      "description": "Summarize the open visual feedback and unblock the final board refinements.as ga asdfg sg awg ag ag aga garg arg arg rag arga rg arg r gar garg areg rg arg raeg rg rg rg",
+      "column": "review",
+      "priority": "low"
+    },
+    {
+      "id": "5",
+      "title": "Review API failure copy",
+      "description": "Write user-facing fallback messaging for request timeouts and mutation failures.",
+      "column": "review",
+      "priority": "high"
+    },
+    {
+      "id": "6",
+      "title": "Map keyboard shortcuts",
+      "description": "Document the keyboard interactions expected for task movement and quick editing.",
+      "column": "review",
+      "priority": "medium"
+    },
+    {
+      "id": "7",
+      "title": "Implement task search",
+      "description": "Filter tasks by title and description without dropping cached data from the board.",
+      "column": "review",
+      "priority": "high"
+    },
+    {
+      "id": "9",
+      "title": "Add loading placeholders",
+      "description": "Improve perceived performance when the board waits on the local API.",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "10",
+      "title": "Tune responsive layout",
+      "description": "Ensure the dashboard holds up on tablet and narrow laptop widths.",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "11",
+      "title": "Check empty column messaging",
+      "description": "Verify each column gives a clear next action when no tasks are present.",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "12",
+      "title": "Test dialog validation",
+      "description": "Confirm title and description validation blocks empty submissions.",
+      "column": "in_progress",
+      "priority": "high"
+    },
+    {
+      "id": "13",
+      "title": "Review accessibility labels",
+      "description": "Inspect button labels and dialog semantics with keyboard-only navigation.",
+      "column": "in_progress",
+      "priority": "medium"
+    },
+    {
+      "id": "14",
+      "title": "Validate pagination controls",
+      "description": "Make sure each column can reveal more tasks without affecting the others.",
+      "column": "review",
+      "priority": "low"
+    },
+    {
+      "id": "15",
+      "title": "Set up React Query cache",
+      "description": "Centralize task fetching and keep stale task data from refetching too aggressively.",
+      "column": "done",
+      "priority": "high"
+    },
+    {
+      "id": "16",
+      "title": "Create Axios API client",
+      "description": "Move API calls into a dedicated layer with a configurable base URL.",
+      "column": "in_progress",
+      "priority": "medium"
+    },
+    {
+      "id": "17",
+      "title": "Configure Redux UI slice",
+      "description": "Track search and per-column pagination state separate from server state.",
+      "column": "done",
+      "priority": "low"
+    },
+    {
+      "id": "18",
+      "title": "Accusantium sequi ha",
+      "description": "Ut rerum aliqua Exe",
+      "column": "review",
+      "priority": "medium"
+    },
+    {
+      "title": "title",
+      "description": "des",
+      "column": "in_progress",
+      "priority": "medium",
+      "id": "lNj6reEmMKo"
+    },
+    {
+      "title": "s",
+      "description": "s",
+      "column": "backlog",
+      "priority": "medium",
+      "id": "vqUNfzJ26xM"
+    },
+    {
+      "title": "test",
+      "description": "test",
+      "column": "review",
+      "priority": "medium",
+      "id": "CeRFJARD1KE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
